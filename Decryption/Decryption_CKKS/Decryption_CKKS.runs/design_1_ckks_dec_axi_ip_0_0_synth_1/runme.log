@@ -1,0 +1,445 @@
+
+*** Running vivado
+    with args -log design_1_ckks_dec_axi_ip_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_ckks_dec_axi_ip_0_0.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Dec  2 16:44:06 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_ckks_dec_axi_ip_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:25 ; elapsed = 00:00:22 . Memory (MB): peak = 535.160 ; gain = 222.000
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/CKKS/CKKS_boot_fin/Decryption/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2025.2/Vivado/data/ip'.
+Command: synth_design -top design_1_ckks_dec_axi_ip_0_0 -part xc7z020clg484-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 23480
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1314.746 ; gain = 537.926
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_ckks_dec_axi_ip_0_0' [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ip/design_1_ckks_dec_axi_ip_0_0_1/synth/design_1_ckks_dec_axi_ip_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'ckks_dec_axi_wrapper' [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_dec_axi_wrapper.v:19]
+INFO: [Synth 8-6157] synthesizing module 'ckks_poly_mem64' [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_poly_mem64.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ckks_poly_mem64' (0#1) [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_poly_mem64.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ckks_dec_top' [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_dec_top.v:8]
+INFO: [Synth 8-6157] synthesizing module 'ckks_relin_unit' [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_relin_unit.v:15]
+INFO: [Synth 8-6155] done synthesizing module 'ckks_relin_unit' (0#1) [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_relin_unit.v:15]
+INFO: [Synth 8-6157] synthesizing module 'ckks_decryptor' [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_decryptor.v:9]
+INFO: [Synth 8-226] default block is never used [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_decryptor.v:103]
+INFO: [Synth 8-6155] done synthesizing module 'ckks_decryptor' (0#1) [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_decryptor.v:9]
+INFO: [Synth 8-6157] synthesizing module 'ckks_decoder' [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_decoder.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'ckks_decoder' (0#1) [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_decoder.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'ckks_dec_top' (0#1) [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_dec_top.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'ckks_dec_axi_wrapper' (0#1) [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_dec_axi_wrapper.v:19]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ckks_dec_axi_ip_0_0' (0#1) [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ip/design_1_ckks_dec_axi_ip_0_0_1/synth/design_1_ckks_dec_axi_ip_0_0.v:53]
+WARNING: [Synth 8-6014] Unused sequential element d2_we_reg was removed.  [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_relin_unit.v:75]
+WARNING: [Synth 8-6014] Unused sequential element d3_we_reg was removed.  [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_relin_unit.v:76]
+INFO: [Synth 8-7129] Port M_prime_in[63] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[62] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[61] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[60] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[59] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[58] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[57] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[56] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[55] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[54] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[53] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[52] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[1] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[0] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[3] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[2] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[1] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[0] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[1] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[0] in module ckks_dec_axi_wrapper is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1447.309 ; gain = 670.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 1447.309 ; gain = 670.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 1447.309 ; gain = 670.488
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.145 . Memory (MB): peak = 1447.309 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ip/design_1_ckks_dec_axi_ip_0_0_1/src/zedboard_dec_ckks.xdc] for cell 'inst'
+Finished Parsing XDC File [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ip/design_1_ckks_dec_axi_ip_0_0_1/src/zedboard_dec_ckks.xdc] for cell 'inst'
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ip/design_1_ckks_dec_axi_ip_0_0_1/src/zedboard_dec_ckks.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_ckks_dec_axi_ip_0_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_ckks_dec_axi_ip_0_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [D:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.runs/design_1_ckks_dec_axi_ip_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.runs/design_1_ckks_dec_axi_ip_0_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1447.309 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.174 . Memory (MB): peak = 1447.309 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:43 ; elapsed = 00:00:49 . Memory (MB): peak = 1447.309 ; gain = 670.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:43 ; elapsed = 00:00:49 . Memory (MB): peak = 1447.309 ; gain = 670.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:44 ; elapsed = 00:00:49 . Memory (MB): peak = 1447.309 ; gain = 670.488
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ckks_relin_unit'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ckks_decryptor'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  R_IDLE |                              000 |                              000
+                  R_LOAD |                              001 |                              001
+             R_PASS1_ADR |                              010 |                              010
+             R_PASS1_MUL |                              011 |                              011
+             R_PASS2_ADR |                              100 |                              100
+             R_PASS2_MUL |                              101 |                              101
+                  R_EMIT |                              110 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'ckks_relin_unit'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  D_LOAD |                               00 |                               00
+              D_ADDR_TAP |                               01 |                               01
+              D_PIPE_MUL |                               10 |                               10
+                  D_EMIT |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'ckks_decryptor'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:45 ; elapsed = 00:00:51 . Memory (MB): peak = 1447.309 ; gain = 670.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   64 Bit       Adders := 11    
+	   3 Input   64 Bit       Adders := 1     
+	   2 Input   52 Bit       Adders := 1     
+	   2 Input   11 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 6     
+	   3 Input   10 Bit       Adders := 2     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 2     
++---XORs : 
+	   2 Input      1 Bit         XORs := 2     
++---Registers : 
+	               64 Bit    Registers := 18    
+	               32 Bit    Registers := 9     
+	               16 Bit    Registers := 1     
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 12    
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 23    
++---RAMs : 
+	              64K Bit	(1024 X 64 bit)          RAMs := 7     
++---Muxes : 
+	   2 Input   64 Bit        Muxes := 10    
+	   6 Input   64 Bit        Muxes := 4     
+	   4 Input   64 Bit        Muxes := 1     
+	   2 Input   53 Bit        Muxes := 1     
+	   2 Input   52 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 3     
+	   8 Input   10 Bit        Muxes := 2     
+	   6 Input   10 Bit        Muxes := 4     
+	   2 Input   10 Bit        Muxes := 2     
+	   4 Input   10 Bit        Muxes := 3     
+	   6 Input    4 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 3     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 17    
+	   8 Input    1 Bit        Muxes := 2     
+	   6 Input    1 Bit        Muxes := 18    
+	   4 Input    1 Bit        Muxes := 14    
+	   9 Input    1 Bit        Muxes := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7129] Port M_prime_in[63] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[62] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[61] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[60] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[59] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[58] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[57] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[56] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[55] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[54] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[53] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port M_prime_in[52] in module ckks_decoder is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[63] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[62] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[61] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[60] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[59] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[58] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[57] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[56] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[55] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[54] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[53] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D1_C1_in[52] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[63] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[62] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[61] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[60] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[59] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[58] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[57] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[56] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[55] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[54] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[53] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D2_C2_in[52] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[63] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[62] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[61] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[60] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[59] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[58] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[57] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[56] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[55] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[54] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[53] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port D3_in[52] in module ckks_relin_unit is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[1] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[0] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[3] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[2] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[1] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[0] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[1] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[0] in module ckks_dec_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-12589] Found 12 bits of RAM  (inst/u_relini_2) with no load. RAM width may be reduced from 64 to 52 
+WARNING: [Synth 8-3936] Found unconnected internal register 'u_dec_core/u_relin/u_d1_mem/dout_reg' and it is trimmed from '64' to '52' bits. [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_poly_mem64.v:33]
+INFO: [Synth 8-12589] Found 12 bits of RAM  (inst/u_relini_3) with no load. RAM width may be reduced from 64 to 52 
+WARNING: [Synth 8-3936] Found unconnected internal register 'u_dec_core/u_relin/u_d2_mem/dout_reg' and it is trimmed from '64' to '52' bits. [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_poly_mem64.v:33]
+INFO: [Synth 8-12589] Found 12 bits of RAM  (inst/u_relini_4) with no load. RAM width may be reduced from 64 to 52 
+WARNING: [Synth 8-3936] Found unconnected internal register 'u_dec_core/u_relin/u_d3_mem/dout_reg' and it is trimmed from '64' to '52' bits. [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_poly_mem64.v:33]
+INFO: [Synth 8-12589] Found 12 bits of RAM  (inst/u_relini_5) with no load. RAM width may be reduced from 64 to 52 
+WARNING: [Synth 8-3936] Found unconnected internal register 'u_dec_core/u_relin/u_d3s_mem/dout_reg' and it is trimmed from '64' to '52' bits. [d:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.gen/sources_1/bd/design_1/ipshared/1301/src/ckks_poly_mem64.v:33]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:00 ; elapsed = 00:01:07 . Memory (MB): peak = 1528.152 ; gain = 751.332
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+-----------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object                              | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+-----------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|inst        | u_dec_out_buf/mem_reg                   | 1 K x 64(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 
+|inst        | u_dec_core/u_relin/u_d1_mem/mem_reg     | 1 K x 52(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 1      | 
+|inst        | u_dec_core/u_relin/u_d2_mem/mem_reg     | 1 K x 52(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 1      | 
+|inst        | u_dec_core/u_relin/u_d3_mem/mem_reg     | 1 K x 52(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 1      | 
+|inst        | u_dec_core/u_relin/u_d3s_mem/mem_reg    | 1 K x 52(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 1      | 
+|inst        | u_dec_core/u_decryptor/u_c1_buf/mem_reg | 1 K x 64(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 
+|inst        | u_dec_core/u_decryptor/u_c2_buf/mem_reg | 1 K x 64(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 
++------------+-----------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:14 ; elapsed = 00:01:22 . Memory (MB): peak = 1646.879 ; gain = 870.059
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:14 ; elapsed = 00:01:22 . Memory (MB): peak = 1650.352 ; gain = 873.531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+-----------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object                              | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+-----------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|inst        | u_dec_out_buf/mem_reg                   | 1 K x 64(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 
+|inst        | u_dec_core/u_relin/u_d1_mem/mem_reg     | 1 K x 52(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 1      | 
+|inst        | u_dec_core/u_relin/u_d2_mem/mem_reg     | 1 K x 52(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 1      | 
+|inst        | u_dec_core/u_relin/u_d3_mem/mem_reg     | 1 K x 52(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 1      | 
+|inst        | u_dec_core/u_relin/u_d3s_mem/mem_reg    | 1 K x 52(READ_FIRST)   | W | R |                        |   |   | Port A           | 1      | 1      | 
+|inst        | u_dec_core/u_decryptor/u_c1_buf/mem_reg | 1 K x 64(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 
+|inst        | u_dec_core/u_decryptor/u_c2_buf/mem_reg | 1 K x 64(READ_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 
++------------+-----------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_out_buf/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_out_buf/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_relin/u_d1_mem/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_relin/u_d1_mem/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_relin/u_d2_mem/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_relin/u_d2_mem/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_relin/u_d3_mem/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_relin/u_d3_mem/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_relin/u_d3s_mem/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_relin/u_d3s_mem/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_decryptor/u_c1_buf/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_decryptor/u_c1_buf/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_decryptor/u_c2_buf/mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance inst/u_dec_core/u_decryptor/u_c2_buf/mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:14 ; elapsed = 00:01:22 . Memory (MB): peak = 1669.473 ; gain = 892.652
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:18 ; elapsed = 00:01:26 . Memory (MB): peak = 1906.117 ; gain = 1129.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:18 ; elapsed = 00:01:26 . Memory (MB): peak = 1906.117 ; gain = 1129.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:18 ; elapsed = 00:01:26 . Memory (MB): peak = 1906.117 ; gain = 1129.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:18 ; elapsed = 00:01:26 . Memory (MB): peak = 1906.117 ; gain = 1129.297
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:18 ; elapsed = 00:01:26 . Memory (MB): peak = 1907.141 ; gain = 1130.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:18 ; elapsed = 00:01:26 . Memory (MB): peak = 1907.141 ; gain = 1130.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |   187|
+|2     |LUT1     |   149|
+|3     |LUT2     |   476|
+|4     |LUT3     |   151|
+|5     |LUT4     |   150|
+|6     |LUT5     |   180|
+|7     |LUT6     |   202|
+|8     |RAMB18E1 |     4|
+|9     |RAMB36E1 |    10|
+|10    |FDRE     |  1000|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:18 ; elapsed = 00:01:26 . Memory (MB): peak = 1907.141 ; gain = 1130.320
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:52 ; elapsed = 00:01:19 . Memory (MB): peak = 1907.141 ; gain = 1130.320
+Synthesis Optimization Complete : Time (s): cpu = 00:01:18 ; elapsed = 00:01:26 . Memory (MB): peak = 1907.141 ; gain = 1130.320
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.043 . Memory (MB): peak = 1910.238 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 201 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1913.934 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 1fa907de
+INFO: [Common 17-83] Releasing license: Synthesis
+132 Infos, 6 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:26 ; elapsed = 00:01:37 . Memory (MB): peak = 1913.934 ; gain = 1361.746
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1913.934 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.runs/design_1_ckks_dec_axi_ip_0_0_synth_1/design_1_ckks_dec_axi_ip_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_ckks_dec_axi_ip_0_0, cache-ID = 58b5a1566c8366b2
+INFO: [Coretcl 2-1174] Renamed 12 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1913.934 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/CKKS/CKKS_boot_fin/Decryption/Decryption_CKKS/Decryption_CKKS.runs/design_1_ckks_dec_axi_ip_0_0_synth_1/design_1_ckks_dec_axi_ip_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_ckks_dec_axi_ip_0_0_utilization_synth.rpt -pb design_1_ckks_dec_axi_ip_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  2 16:46:13 2026...

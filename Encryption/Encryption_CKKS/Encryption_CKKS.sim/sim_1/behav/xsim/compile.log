@@ -1,0 +1,31 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/ckks_params.vh" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/barrett_reduction.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module barrett_reduction
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/bs_coeff_to_slot.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bs_coeff_to_slot
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/bs_eval_mod.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bs_eval_mod
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/bs_mod_raise.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bs_mod_raise
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/bs_slot_to_coeff.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bs_slot_to_coeff
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/ckks_audio_bram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ckks_audio_bram
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/ckks_bootstrap_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ckks_bootstrap_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/ckks_enc_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ckks_enc_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/ckks_encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ckks_encoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/ckks_encryptor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ckks_encryptor
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/ckks_he_alu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ckks_he_alu
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/ckks_poly_mem64.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ckks_poly_mem64
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sources_1/new/ntt_butterfly.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ntt_butterfly
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.srcs/sim_1/new/tb_ckks_enc_audio.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_ckks_enc_audio
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/CKKS/CKKS_boot_fin/Encryption/Encryption_CKKS/Encryption_CKKS.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

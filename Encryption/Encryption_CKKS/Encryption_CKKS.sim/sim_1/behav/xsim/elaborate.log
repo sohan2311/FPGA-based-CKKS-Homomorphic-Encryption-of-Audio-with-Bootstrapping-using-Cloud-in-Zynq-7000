@@ -1,0 +1,29 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_ckks_enc_audio_behav xil_defaultlib.tb_ckks_enc_audio xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.ckks_audio_bram
+Compiling module xil_defaultlib.ckks_encoder
+Compiling module xil_defaultlib.ckks_poly_mem64(MEM_FILE="pk_a.m...
+Compiling module xil_defaultlib.ckks_poly_mem64(MEM_FILE="pk_b.m...
+Compiling module xil_defaultlib.ckks_poly_mem64
+Compiling module xil_defaultlib.ckks_encryptor
+Compiling module xil_defaultlib.bs_mod_raise
+Compiling module xil_defaultlib.barrett_reduction
+Compiling module xil_defaultlib.ntt_butterfly
+Compiling module xil_defaultlib.ckks_he_alu
+Compiling module xil_defaultlib.bs_coeff_to_slot
+Compiling module xil_defaultlib.bs_eval_mod
+Compiling module xil_defaultlib.bs_slot_to_coeff
+Compiling module xil_defaultlib.ckks_bootstrap_top
+Compiling module xil_defaultlib.ckks_enc_top
+Compiling module xil_defaultlib.tb_ckks_enc_audio
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_ckks_enc_audio_behav

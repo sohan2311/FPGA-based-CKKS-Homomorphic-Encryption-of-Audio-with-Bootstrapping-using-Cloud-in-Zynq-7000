@@ -1,0 +1,20 @@
+{
+  "pair": [
+    "bengali",
+    "gujarati"
+  ],
+  "homomorphic_addition": {
+    "frames": 40,
+    "samples": 40960,
+    "max_abs_err_M": 26,
+    "mse": 39.4966,
+    "snr_db": 56.81
+  },
+  "homomorphic_multiplication": {
+    "frames": 40,
+    "samples": 40960,
+    "max_abs_err_M": 72,
+    "mse": 103.5296,
+    "snr_db": 66.12
+  }
+}

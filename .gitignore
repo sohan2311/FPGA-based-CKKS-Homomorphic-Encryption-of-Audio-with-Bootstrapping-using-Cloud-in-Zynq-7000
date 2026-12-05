@@ -1,0 +1,13 @@
+*.jou
+*.str
+*.backup.jou
+*.backup.log
+.Xil/
+__pycache__/
+*.pyc
+.jobs/
+vivado*.log
+webtalk*
+hs_err*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,102 @@
+[
+  {
+    "language": "Bengali",
+    "c1_wav": "enc_cipher_c1_bengali.wav",
+    "c2_wav": "enc_cipher_c2_bengali.wav",
+    "waveform_png": "waveform_comparison_bengali.png",
+    "corr_orig_vs_c1": -0.002644,
+    "corr_orig_vs_c2": -0.003682,
+    "c1_rms_pcm": 18893.8,
+    "enc_snr_db": -18.94
+  },
+  {
+    "language": "Gujarati",
+    "c1_wav": "enc_cipher_c1_gujarati.wav",
+    "c2_wav": "enc_cipher_c2_gujarati.wav",
+    "waveform_png": "waveform_comparison_gujarati.png",
+    "corr_orig_vs_c1": -0.009321,
+    "corr_orig_vs_c2": -0.005197,
+    "c1_rms_pcm": 18893.8,
+    "enc_snr_db": -14.25
+  },
+  {
+    "language": "Hindi",
+    "c1_wav": "enc_cipher_c1_hindi.wav",
+    "c2_wav": "enc_cipher_c2_hindi.wav",
+    "waveform_png": "waveform_comparison_hindi.png",
+    "corr_orig_vs_c1": -0.003149,
+    "corr_orig_vs_c2": -0.010528,
+    "c1_rms_pcm": 18893.8,
+    "enc_snr_db": -13.83
+  },
+  {
+    "language": "Kannada",
+    "c1_wav": "enc_cipher_c1_kannada.wav",
+    "c2_wav": "enc_cipher_c2_kannada.wav",
+    "waveform_png": "waveform_comparison_kannada.png",
+    "corr_orig_vs_c1": 0.005226,
+    "corr_orig_vs_c2": -0.003166,
+    "c1_rms_pcm": 18893.8,
+    "enc_snr_db": -23.98
+  },
+  {
+    "language": "Malayalam",
+    "c1_wav": "enc_cipher_c1_malayalam.wav",
+    "c2_wav": "enc_cipher_c2_malayalam.wav",
+    "waveform_png": "waveform_comparison_malayalam.png",
+    "corr_orig_vs_c1": -0.00439,
+    "corr_orig_vs_c2": 0.000151,
+    "c1_rms_pcm": 18893.8,
+    "enc_snr_db": -15.41
+  },
+  {
+    "language": "Marathi",
+    "c1_wav": "enc_cipher_c1_marathi.wav",
+    "c2_wav": "enc_cipher_c2_marathi.wav",
+    "waveform_png": "waveform_comparison_marathi.png",
+    "corr_orig_vs_c1": 0.001627,
+    "corr_orig_vs_c2": 0.001398,
+    "c1_rms_pcm": 18893.8,
+    "enc_snr_db": -27.37
+  },
+  {
+    "language": "Punjabi",
+    "c1_wav": "enc_cipher_c1_punjabi.wav",
+    "c2_wav": "enc_cipher_c2_punjabi.wav",
+    "waveform_png": "waveform_comparison_punjabi.png",
+    "corr_orig_vs_c1": 0.005302,
+    "corr_orig_vs_c2": -0.001952,
+    "c1_rms_pcm": 18893.8,
+    "enc_snr_db": -16.86
+  },
+  {
+    "language": "Tamil",
+    "c1_wav": "enc_cipher_c1_tamil.wav",
+    "c2_wav": "enc_cipher_c2_tamil.wav",
+    "waveform_png": "waveform_comparison_tamil.png",
+    "corr_orig_vs_c1": -0.002748,
+    "corr_orig_vs_c2": 0.000379,
+    "c1_rms_pcm": 18893.8,
+    "enc_snr_db": -5.58
+  },
+  {
+    "language": "Telugu",
+    "c1_wav": "enc_cipher_c1_telugu.wav",
+    "c2_wav": "enc_cipher_c2_telugu.wav",
+    "waveform_png": "waveform_comparison_telugu.png",
+    "corr_orig_vs_c1": 0.003513,
+    "corr_orig_vs_c2": -0.001255,
+    "c1_rms_pcm": 18893.8,
+    "enc_snr_db": -17.68
+  },
+  {
+    "language": "Urdu",
+    "c1_wav": "enc_cipher_c1_urdu.wav",
+    "c2_wav": "enc_cipher_c2_urdu.wav",
+    "waveform_png": "waveform_comparison_urdu.png",
+    "corr_orig_vs_c1": 0.005346,
+    "corr_orig_vs_c2": -0.001311,
+    "c1_rms_pcm": 18893.8,
+    "enc_snr_db": -20.17
+  }
+]

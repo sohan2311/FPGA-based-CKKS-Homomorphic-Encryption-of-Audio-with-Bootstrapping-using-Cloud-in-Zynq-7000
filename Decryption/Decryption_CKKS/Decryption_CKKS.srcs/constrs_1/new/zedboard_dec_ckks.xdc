@@ -1,0 +1,2 @@
+set_operating_conditions -process typical
+set_operating_conditions -design_power_budget 3.000

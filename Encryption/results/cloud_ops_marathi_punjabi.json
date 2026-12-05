@@ -1,0 +1,20 @@
+{
+  "pair": [
+    "marathi",
+    "punjabi"
+  ],
+  "homomorphic_addition": {
+    "frames": 40,
+    "samples": 40960,
+    "max_abs_err_M": 26,
+    "mse": 39.4966,
+    "snr_db": 53.15
+  },
+  "homomorphic_multiplication": {
+    "frames": 40,
+    "samples": 40960,
+    "max_abs_err_M": 41,
+    "mse": 39.3614,
+    "snr_db": 44.65
+  }
+}

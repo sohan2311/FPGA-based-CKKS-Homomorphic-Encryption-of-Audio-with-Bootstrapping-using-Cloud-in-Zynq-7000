@@ -1,0 +1,20 @@
+{
+  "pair": [
+    "hindi",
+    "tamil"
+  ],
+  "homomorphic_addition": {
+    "frames": 40,
+    "samples": 40960,
+    "max_abs_err_M": 26,
+    "mse": 39.4966,
+    "snr_db": 65.88
+  },
+  "homomorphic_multiplication": {
+    "frames": 40,
+    "samples": 40960,
+    "max_abs_err_M": 164,
+    "mse": 805.0908,
+    "snr_db": 67.55
+  }
+}

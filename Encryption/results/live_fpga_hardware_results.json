@@ -1,0 +1,76 @@
+{
+  "languages": [
+    {
+      "language": "Bengali",
+      "max_abs_err": 11,
+      "snr_db": 56.83
+    },
+    {
+      "language": "Gujarati",
+      "max_abs_err": 11,
+      "snr_db": 40.39
+    },
+    {
+      "language": "Hindi",
+      "max_abs_err": 9,
+      "snr_db": 63.88
+    },
+    {
+      "language": "Kannada",
+      "max_abs_err": 11,
+      "snr_db": 7.19
+    },
+    {
+      "language": "Malayalam",
+      "max_abs_err": 10,
+      "snr_db": 40.52
+    },
+    {
+      "language": "Marathi",
+      "max_abs_err": 10,
+      "snr_db": 51.76
+    },
+    {
+      "language": "Punjabi",
+      "max_abs_err": 12,
+      "snr_db": 51.19
+    },
+    {
+      "language": "Tamil",
+      "max_abs_err": 12,
+      "snr_db": 70.68
+    },
+    {
+      "language": "Telugu",
+      "max_abs_err": 9,
+      "snr_db": 54.85
+    },
+    {
+      "language": "Urdu",
+      "max_abs_err": 10,
+      "snr_db": 60.2
+    }
+  ],
+  "bram_5s": {
+    "status_hex": "0xA00009C3",
+    "enc_all_done": 1,
+    "frame_idx": 39,
+    "enc_cnt": 40960
+  },
+  "bootstrapping": {
+    "status_hex": "0x0000FC74",
+    "bs_done": 1,
+    "bs_stages_seen": "0xF",
+    "language": "Bengali",
+    "max_abs_err": 32
+  },
+  "cloud_and_fpga_dec": {
+    "pair": [
+      "Hindi",
+      "Tamil"
+    ],
+    "add_max_err": 14,
+    "add_snr_db": 68.27,
+    "mult_hw_vs_sw_diff": 0
+  }
+}
